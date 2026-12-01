@@ -210,9 +210,14 @@ export default function AdminForm({ initial }: { initial: WorkshopConfig }) {
         </button>
       </div>
 
-      <a href="/workshop" target="_blank" className="mb-6 inline-block text-sm text-[var(--combat)]">
-        Ver la landing →
-      </a>
+      <div className="mb-6 flex flex-wrap gap-5 text-sm">
+        <a href="/workshop" target="_blank" className="text-[var(--combat)]">
+          Ver la landing →
+        </a>
+        <a href="/workshop/admin/beca" className="font-semibold text-[var(--combat)]">
+          Beca / Prospecta sin Rogar →
+        </a>
+      </div>
 
       {/* Evento */}
       <section className="ws-panel mb-5 p-5">
