@@ -25,7 +25,7 @@ const barlow = Barlow({
 
 const TITLE = 'Membresía El Búnker del Vendedor';
 const DESCRIPTION =
-  'Un sistema de ventas que sí sostienes, acompañamiento en vivo cada semana y la mentalidad para vender sin miedo ni rogar. Vender no se improvisa: se entrena.';
+  'Aprende a atraer a tu cliente ideal, presentar tu oferta con claridad, resolver objeciones y cerrar ventas con confianza.';
 
 export const metadata: Metadata = {
   title: TITLE,
