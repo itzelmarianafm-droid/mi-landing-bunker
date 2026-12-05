@@ -168,11 +168,11 @@ export const VALUE_STACK: ValueGroup[] = [
           "Nos sentamos contigo, a solas, a ver tu negocio con lupa: qué te está frenando, qué pieza te falta y por dónde empezar. Sales con una hoja de ruta hecha para ti, no genérica. Es la diferencia entre adivinar por meses y saber exactamente qué hacer mañana.",
       },
       {
-        name: "3 meses de la herramienta de contenido con IA",
-        benefit: "Acceso 3 meses a la herramienta de contenido.",
+        name: "Te producimos 2 videos magnéticos",
+        benefit: "Para que atraigas clientes y promuevas tu oferta.",
         valueMXN: 2400,
         tooltip:
-          "Anuncios, reels y mensajes listos con unos clics, redactados como si tuvieras un estratega publicitario al lado. Dejas de depender de la inspiración y produces aunque ese día no te sientas creativo.",
+          "Nuestro equipo te produce 2 videos pensados para vender: un mensaje claro, un gancho que detiene el scroll y un llamado a la acción que lleva a tu cliente ideal hacia tu oferta. Te olvidas de grabar a ciegas y tienes contenido listo para atraer prospectos.",
       },
       {
         name: "Clase especial de tráfico pago",

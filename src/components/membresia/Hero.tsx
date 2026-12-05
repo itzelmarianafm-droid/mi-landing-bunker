@@ -11,12 +11,18 @@ export default function Hero() {
             <div className="eyebrow">El Búnker del Vendedor · Membresía</div>
             <h1 className="disp">
               Deja de vender a <span className="o">ciegas</span>. Entrena cada
-              semana con Paco y Mariana.
+              semana y vuélvete un experto en generar prospectos y cerrar
+              ventas.
             </h1>
             <p className="sub">
-              Un sistema de ventas que sí sostienes, acompañamiento en vivo cada
-              semana y la mentalidad para vender sin miedo ni rogar. Porque
-              vender no se improvisa: se entrena.
+              Aprende a atraer a tu cliente ideal, presentar tu oferta con
+              claridad, resolver objeciones y cerrar ventas con confianza.
+            </p>
+            <p className="sub">
+              Además, fortalece tu mentalidad y liderazgo, y aprende a usar la
+              inteligencia artificial para optimizar tu proceso comercial,
+              ahorrar horas de trabajo y realizar tareas por las que antes
+              necesitabas pagar a alguien más.
             </p>
             <CtaButton action="scroll" className="lg">
               Quiero entrar a la membresía
