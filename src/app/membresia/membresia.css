@@ -664,12 +664,9 @@
   flex: 0 0 24px;
 }
 
-/* Barras fijas arriba y abajo con el CTA a #planes */
+/* Barra fija inferior con el CTA a #planes */
 .membresia {
   padding-bottom: 72px; /* espacio para la barra inferior */
-}
-.membresia #planes {
-  scroll-margin-top: 64px;
 }
 html:has(.membresia) {
   scroll-behavior: smooth;
@@ -685,11 +682,6 @@ html:has(.membresia) {
   background: rgba(14, 18, 22, 0.96);
   backdrop-filter: blur(8px);
   padding: 10px max(20px, calc((100vw - 1040px) / 2 + 20px));
-}
-.membresia .mbar-top {
-  position: sticky;
-  top: 0;
-  border-bottom: 2px solid var(--accent);
 }
 .membresia .mbar-bottom {
   position: fixed;
@@ -715,25 +707,6 @@ html:has(.membresia) {
   font-size: 19px;
   letter-spacing: 0.01em;
 }
-.membresia .mbar .st .live {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 600;
-}
-.membresia .mbar .st .live::before {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  animation: mbar-pulse 1.6s ease-in-out infinite;
-}
-@keyframes mbar-pulse {
-  50% {
-    opacity: 0.35;
-  }
-}
 .membresia .mbar .btn {
   flex: 0 0 auto;
   font-size: 16px;
@@ -744,11 +717,6 @@ html:has(.membresia) {
 }
 .membresia .mbar-bottom.show ~ .wafloat {
   bottom: 88px; /* encima de la barra inferior */
-}
-@media (prefers-reduced-motion: reduce) {
-  .membresia .mbar .st .live::before {
-    animation: none;
-  }
 }
 
 @media (max-width: 820px) {

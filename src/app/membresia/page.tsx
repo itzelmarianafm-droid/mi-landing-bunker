@@ -11,13 +11,12 @@ import FinalCTA from '@/components/membresia/FinalCTA';
 import Footer from '@/components/membresia/Footer';
 import WhatsAppFloat from '@/components/membresia/WhatsAppFloat';
 import PopoverToggle from '@/components/membresia/PopoverToggle';
-import { TopBar, BottomBar } from '@/components/membresia/StickyBars';
+import { BottomBar } from '@/components/membresia/StickyBars';
 
 export default function MembresiaPage() {
   return (
     <>
       <Analytics />
-      <TopBar />
       <Hero />
       <Problem />
       <Solution />
